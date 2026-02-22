@@ -1,0 +1,30 @@
+{
+  "name": "egn-bg-js",
+  "version": "1.0.0",
+  "description": "Simple JavaScript validator for Bulgarian EGN.",
+  "main": "validate.js",
+  "scripts": {
+    "test": "node validate.test.js"
+  },
+  "keywords": [
+    "egn",
+    "bulgaria",
+    "validator",
+    "javascript"
+  ],
+  "author": "Ivajlo Kostov",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MetalinvestRemko/egn.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MetalinvestRemko/egn/issues"
+  },
+  "homepage": "https://github.com/MetalinvestRemko/egn#readme",
+  "files": [
+    "validate.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
